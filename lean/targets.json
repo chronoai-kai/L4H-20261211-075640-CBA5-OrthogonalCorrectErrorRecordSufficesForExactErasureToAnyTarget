@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-075640-CBA5-OrthogonalCorrectErrorRecordSufficesForExactErasureToAnyTarget",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $P$ be an orthogonal projection ($P=P^2=P^\\dagger$) on $\\mathbb C^n$, and $\\tau_0,\\tau_1,\\eta_0,\\eta_1$ density operators with $P\\tau_jP=\\tau_j$ and $(I-P)\\eta_j(I-P)=\\eta_j$ for $j=0,1$. Then for every density operator $\\omega$ there is a CPTP map $\\Lambda$ with $\\Lambda\\tau_j=\\tau_j$ and $\\Lambda\\eta_j=\\omega$ for $j=0,1$, for instance $\\Lambda(H)=PHP+\\operatorname{Tr}((I-P)H)\\,\\omega$.",
+          "title": "Orthogonal correct/error record suffices for exact erasure to any target",
+          "value": "It gives a concrete sufficient hypothesis, an orthogonal record separating correct from error events, under which the erasure operation exists. It generalizes restricted mechanisms to an arbitrary target state.\n\nThe proof exhibits the channel that compresses its input to the range of the projection and adds the target state weighted by the trace of the input compressed to the complementary range; it has a Kraus representation and is CPTP. It fixes each correct state because the compression of a correct state to the range is the state itself and its compression to the complementary range vanishes. It sends each error state to the target state because its compression to the range vanishes and the trace of its compression to the complementary range is one."
+        },
+        "zh": {
+          "statement": "设 $P$ 为 $\\mathbb C^n$ 上的正交投影($P=P^2=P^\\dagger$),$\\tau_0,\\tau_1,\\eta_0,\\eta_1$ 为密度算符,且对 $j=0,1$ 有 $P\\tau_jP=\\tau_j$ 与 $(I-P)\\eta_j(I-P)=\\eta_j$。则对每个密度算符 $\\omega$,存在 CPTP 映射 $\\Lambda$ 使 $\\Lambda\\tau_j=\\tau_j$、$\\Lambda\\eta_j=\\omega$($j=0,1$),例如 $\\Lambda(H)=PHP+\\operatorname{Tr}((I-P)H)\\,\\omega$。",
+          "title": "正交的正确/错误记录足以精确擦除至任意目标",
+          "value": "它给出擦除操作存在的一个具体充分条件:存在区分正确与错误事件的正交记录。它把受限机制推广到任意目标态。\n\n证明给出这样一个信道:把输入压缩到该投影的值域上,再加上目标态,其权重为输入压缩到该值域的正交补上所得部分的迹;它具有 Kraus 表示,是 CPTP 的。由于正确态在该值域上的压缩就是其本身,且在正交补上的压缩为零,它固定每个正确态;由于错误态在该值域上的压缩为零,且在正交补上压缩部分的迹为一,它把每个错误态映到目标态。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 380–383",
+        "path": "README.md",
+        "prior_credit": "Haobo Ma and Wenlin Zhang; motivated by the orthogonal equal/different records in Kaszlikowski et al. (2003), Acín et al. (2004) and Bae–Acín (2007).",
+        "revision": "6bcf206fbbca888b40cb35a489888a9e937f89c1",
+        "sha256": "2456703acd4153c1fcdb9f3af340abd0b48dc1ce536551a2e0c84ec501da402a"
+      },
+      "state": "preparing",
+      "target_digest": "a5d710be1c28ad65750bc6676f2432661d6e5f9df0caf9731f8c2fc118487261"
+    }
+  }
 }
