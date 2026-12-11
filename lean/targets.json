@@ -24,6 +24,30 @@
           "value": "它给出擦除操作存在的一个具体充分条件:存在区分正确与错误事件的正交记录。它把受限机制推广到任意目标态。\n\n证明给出这样一个信道:把输入压缩到该投影的值域上,再加上目标态,其权重为输入压缩到该值域的正交补上所得部分的迹;它具有 Kraus 表示,是 CPTP 的。由于正确态在该值域上的压缩就是其本身,且在正交补上的压缩为零,它固定每个正确态;由于错误态在该值域上的压缩为零,且在正交补上压缩部分的迹为一,它把每个错误态映到目标态。"
         }
       },
+      "review": {
+        "boundary_cases": "$\\omega$ arbitrary, including $\\omega$ equal to one of the $\\tau_j$.",
+        "correspondence": {
+          "conclusion": "Existence of a CPTP map fixing both $\\tau_j$ and mapping both $\\eta_j$ to $\\omega$ (explicitly $\\Lambda(H)=PHP+\\operatorname{Tr}((I-P)H)\\omega$).",
+          "correspondence": "'Projection' is encoded as an orthogonal projection (P*P=P, Pᴴ=P). This is the reading the source's proof needs, because P must be a valid Kraus operator with P†P+(I-P)=I. The support hypotheses PτⱼP=τⱼ and (I-P)ηⱼ(I-P)=ηⱼ for j=0,1 match the source. The source's ambient setting makes τⱼ and ηⱼ density operators, and their trace one is needed for Ληⱼ=ω; ω is 'a chosen common density operator'. For every such ω, the conclusion asserts a Kraus CPTP map fixing both τⱼ and sending both ηⱼ to ω, which is exactly prop:record. The hypotheses are satisfiable, e.g. P=|0⟩⟨0|, τⱼ=|0⟩⟨0|, ηⱼ=|1⟩⟨1|.",
+          "definitions": "Projection: orthogonal projection $P=P^2=P^\\dagger$. Density operators and CPTP as in c1.",
+          "hypotheses": "$P$ an orthogonal projection; $P\\tau_jP=\\tau_j$, $(I-P)\\eta_j(I-P)=\\eta_j$ for $j=0,1$; $\\omega$ a density operator.",
+          "reviewer": "site-review-CkhLnTPmxQXlzNuAKZwgcJ2oSIfToFl5dnWuc3wTGDs",
+          "scope": "Original curated target direct-8c875cb408b30089751f1ddc / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $P$ be an orthogonal projection ($P=P^2=P^\\dagger$) on $\\mathbb C^n$, and $\\tau_0,\\tau_1,\\eta_0,\\eta_1$ density operators with $P\\tau_jP=\\tau_j$ and $(I-P)\\eta_j(I-P)=\\eta_j$ for $j=0,1$. Then for every density operator $\\omega$ there is a CPTP map $\\Lambda$ with $\\Lambda\\tau_j=\\tau_j$ and $\\Lambda\\eta_j=\\omega$ for $j=0,1$, for instance $\\Lambda(H)=PHP+\\operatorname{Tr}((I-P)H)\\,\\omega$."
+        },
+        "dependencies": "Kraus representation of CPTP maps.",
+        "domains": "Finite dimension $n$; $P,\\tau_j,\\eta_j,\\omega$ are $n\\times n$ complex matrices.",
+        "evidence": {
+          "audit_sha256": "012e97aed3cbe719a2dc6185aa2353e51db2f61a805f78105a73aa29d69505d0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bf9a950901069b6ebd3e72702bfd81539c1e3f96254c72a3467055f0892c5941"
+        },
+        "nonvacuity": "E.g. $n=2$, $P=|0\\rangle\\langle0|$, $\\tau_j=|0\\rangle\\langle0|$, $\\eta_j=|1\\rangle\\langle1|$.",
+        "preparer": "site-publication-6bcf206fbbca888b40cb35a489888a9e937f89c1",
+        "reviewer": "site-review-CkhLnTPmxQXlzNuAKZwgcJ2oSIfToFl5dnWuc3wTGDs",
+        "source_sha256": "2456703acd4153c1fcdb9f3af340abd0b48dc1ce536551a2e0c84ec501da402a",
+        "target_digest": "a5d710be1c28ad65750bc6676f2432661d6e5f9df0caf9731f8c2fc118487261"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "6bcf206fbbca888b40cb35a489888a9e937f89c1",
         "sha256": "2456703acd4153c1fcdb9f3af340abd0b48dc1ce536551a2e0c84ec501da402a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a5d710be1c28ad65750bc6676f2432661d6e5f9df0caf9731f8c2fc118487261"
     }
   }
